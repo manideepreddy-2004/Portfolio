@@ -1,0 +1,62 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  background: #0E2A2B;
+  color: white;
+}
+
+.container {
+  display: flex;
+  height: 100vh;
+}
+
+.left {
+  width: 70%;
+  padding: 60px;
+}
+
+.right {
+  width: 30%;
+  background: #1a1a1a;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.right img {
+  width: 80%;
+  border-radius: 50%;
+}
+
+h1 {
+  font-size: 40px;
+}
+
+.buttons a {
+  display: inline-block;
+  margin: 10px 10px 0 0;
+  padding: 10px 15px;
+  background: #4CAF50;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+.social {
+  margin-top: 30px;
+}
+
+.social a {
+  display: inline-flex;
+  align-items: center;
+  margin-right: 20px;
+  text-decoration: none;
+  color: #4CAF50;
+  font-weight: bold;
+}
+
+/* Logo size */
+.icon {
+  width: 20px;
+  margin-right: 8px;
+}
